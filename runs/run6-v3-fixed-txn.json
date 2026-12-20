@@ -1,0 +1,66 @@
+{
+  "url": "https://dev.to/challenges/sentry-2026-12-02",
+  "evidence": [
+    " Key Dates Contest start: December 09, 2026 Submissions due: December 27, 2026 Winners announced: January 07, 2027 Badge Rewards Sentry Agent Tracing Challenge Winner Badge Sentry Agent Tracing Challenge Completion Badge Find Out More Ask questions and share your ideas on the Sentry Agent Tracing Challenge Launch Post.",
+    " Contest entry period ends December 27, 2026 at 11:59 PM PST."
+  ],
+  "answer": "December 27, 2026 at 11:59 PM PST",
+  "converted_deadline": "2026-12-28 15:59 Asia/Shanghai",
+  "evidence_verified": true,
+  "sentry_trace_id": "eba8984821dd45d3ad6e9b52c456da8b",
+  "spans": [
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "fetch_page",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.tool.name": "fetch_page",
+      "url": "https://dev.to/challenges/sentry-2026-12-02",
+      "bytes": 94200,
+      "_latency_s": 1.61
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "extract_deadline_evidence",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.tool.name": "extract_deadline_evidence",
+      "hits": 2,
+      "_latency_s": 0.158
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "chat qwen2.5-0.5b-instruct",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.system": "openai-compatible",
+      "gen_ai.provider.name": "openai-compatible",
+      "gen_ai.request.model": "qwen2.5-0.5b-instruct",
+      "attempts": 1,
+      "gen_ai.response.model": "qwen2.5-0.5b-instruct",
+      "gen_ai.usage.input_tokens": 177,
+      "gen_ai.usage.output_tokens": 20,
+      "_latency_s": 5.707
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "verify_evidence",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.tool.name": "verify_evidence",
+      "evidence_ok": true,
+      "_latency_s": 0.0
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "convert_deadline",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.tool.name": "convert_deadline",
+      "converted": "2026-12-28 15:59 Asia/Shanghai",
+      "_latency_s": 0.006
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "DeadlineScout",
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "DeadlineScout",
+      "_latency_s": 7.497
+    }
+  ]
+}
